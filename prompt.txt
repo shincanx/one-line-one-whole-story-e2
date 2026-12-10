@@ -1,0 +1,1 @@
+Build an entry for the make.fun bounty 'One Line, One Whole Story' (https://make.fun/c/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a): a program that writes one line telling a whole story to /output/entry.txt.
